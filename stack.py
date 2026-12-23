@@ -12,8 +12,9 @@ class stack:
         count=0
         temp=self.top
         while temp:
-            count=count+1
+            
             temp=temp.next
+            count=count+1
         return count<=maxvalue
     def push(self,new_node):
         if self.maxcap(5):
