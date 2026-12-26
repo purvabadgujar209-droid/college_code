@@ -17,7 +17,7 @@ def merge(left,right):
             result.append(right[j])
             j=j+1
     while i<len(left):
-        result.append(left[i])
+        result.append(left[i])  
         i=i+1
     while j <len(right):
         result.append(right[j])
