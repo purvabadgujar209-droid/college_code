@@ -1,5 +1,6 @@
 class Node:
     def __init__(self,data):
+        self.prev=None
         self.data=data
         self.next=None
 class SLL:
@@ -13,14 +14,16 @@ class SLL:
             while temp.next:
                 temp=temp.next
             temp.next=new_node
+            new_node.prev=temp
     def insert(self,new_node,pos):
         if pos==1:
             new_node.next=self.head
+            self.head.prev=new_node
             self.head=new_node
         else:
             p=1
             temp=self.head
-            while(p!=pos-1):
+            while(p!=pos-1 and temp.next):
                 temp=temp.next
                 p=p+1
             new_node.next=temp.next
