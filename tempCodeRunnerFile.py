@@ -1,0 +1,2 @@
+s.reverse()
+st.print()
